@@ -174,6 +174,10 @@ class Box2(smach.State):
             return 'move_close_to_box'
 ```
 
+Here are all the locations for every box state:
+
+![competition report 5 map labelled](https://user-images.githubusercontent.com/35471549/70771260-acea6e00-1d2d-11ea-81e7-2b2c2db5d1bf.png)
+
 ## 6.3 Box Pushing
 The camera and bumper are mainly used for box pushing. If the target marker and box have been found and the robot has just completed the BOX1 or BOX8 state in EVENT_FOUR, the box pushing loop starts. The loop has three states, MOVE_CLOSE_TO_BOX, PUSH and REVERSE. MOVE_CLOSE_TO_BOX transitions to PUSH, PUSH transitions to REVERSE, and REVERSE transitions to MOVE_CLOSE_TO_BOX. MOVE_CLOSE_TO_BOX positions the bot so that the box is right between it's target position and the bot. PUSH is responsible for pushing the bot and it mainly uses the middle bumper. If the middle bumper has not been pressed at least once for a long time then, the bot has probably missed the box and the state Machine transitions to REVERSE. If the robot does make contact with the box, the robot starts adjusting it's rotation angle and pushes the box until the box reaches it's target position or the middle bumper has not been pressed for 2 seconds. If the bumper has not received a press for a while, the state machine transitions to REVERSE. The REVERSE state involves reversing the bot until the camera can see the box marker. Once the main camera sees the marker the state machine can transition to MOVE_CLOSE_TO_BOX with the new box position data to find the optimal box pushing position. The loop can be stopped if the box has been pushed to it's target location or MOVE_CLOSE_TO_BOX cannot move the robot to the optimal pushing position.
 
