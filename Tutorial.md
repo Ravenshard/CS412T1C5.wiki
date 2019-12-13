@@ -2,7 +2,7 @@
 ***
 Line Follow Bot is a node where a turtlebot follows a circuit of events; there are four events. The robot follows a white line for events one, two, and three. For event four, the robot uses a map of the room to find docking stations, and uses an AR tag to find a docking location for a box that is also covered in AR tags. The robot will stop at red lines. The events are described in more detail later on.
 
-Click [comp 4 video](https://github.com/Malcolm1998/CS412T1C4/blob/master/IMG_1204.mp4) for a video of the robot in action.  You may need to download the video file.
+Click [comp 5 video](https://github.com/Malcolm1998/CS412T1C4/blob/master/IMG_1204.mp4) for a video of the robot in action.  You may need to download the video file.
 
 # 2. Software Configuration
 ***
@@ -63,7 +63,7 @@ It's recommended that you run the programs in the order described above, with th
 
 # 5. State Machine
 ***
-![competition report 4 state machine](https://user-images.githubusercontent.com/35471549/70295951-0d196700-17a6-11ea-8818-c0300bebb3fb.png)
+![competition report 5 state machine](https://user-images.githubusercontent.com/35471549/70771122-3f3e4200-1d2d-11ea-8496-c076b854ef4e.png)
 <div align="center">
   To get a bigger picture, open the above picture in a new tab
 </div>
