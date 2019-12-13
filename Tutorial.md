@@ -1,6 +1,6 @@
 # 1. Purpose
 ***
-Line Follow Bot is a node where a turtlebot follows a circuit of events; there are four events. The robot follows a white line for events one, two, and three. For event four, the robot uses a map of the room to find docking stations, and uses an AR tag to find a docking location for a box that is also covered in AR tags. The robot will stop at red lines. The events are described in more detail later on.
+The purpose of this software is to make a turtlebot robot complete a set of tasks in a controlled environment autonomously. The tasks needed to be completed are trivial compared to the the problems faced with trying to develop autonomous cars, however the goal was for us to learn the basics of ROS and how to handle bot and environment interactions. The following document describes how to set up the software and bot to complete competition 5. It also describes the algorithms used to navigate the course.
 
 Click [comp 5 video](https://github.com/Malcolm1998/CS412T1C4/blob/master/IMG_1204.mp4) for a video of the robot in action.  You may need to download the video file.
 
