@@ -15,7 +15,7 @@ After ROS is installed clone the GitHub repository onto the root of your compute
 
 `cd ~`
 
-`git clone https://github.com/Malcolm1998/CS412T1C4.git`
+`git clone https://github.com/Ravenshard/CS412T1C5.git`
 
 Once you have downloaded the repo, you will have everything you need to run the program. The repo also has all the source code for the node. You do not need to move the folder anywhere special as there is no launch file.
 
@@ -128,7 +128,7 @@ We are assuming the robot will be run in the second level robotics lab in CSC, s
 
 Here is the final map of the room:
 
-![competition report 4 map](https://user-images.githubusercontent.com/35471549/70299132-45727280-17b1-11ea-9dae-0cc12578512a.png)
+![competition report 5 map](https://user-images.githubusercontent.com/35471549/70299132-45727280-17b1-11ea-9dae-0cc12578512a.png)
 
 ### Navigation
 navigation was done using SimpleActionClient. To navigate to a certain spot a MoveBaseGoal() instance was filled out sent to the SimpleActionClient instance. To get the information to fill a MoveBaseGoal() instance three steps were done. First the robot was localised using amcl. Then we manually pushed the bot to the target location. Once in location we would copy the last output from the /amcl_pose topic.
@@ -344,5 +344,4 @@ rospy.Subscriber('/usb_cam/image_raw', Image, callbacks.secondary_image_callback
 rospy.Subscriber('ar_pose_marker', AlvarMarkers, callbacks.marker_pose_callback)
 rospy.Subscriber('camera/rgb/image_raw', Image, callbacks.main_image_callback)
 rospy.Subscriber("odom", Odometry, callbacks.odometry_callback)
-rospy.Subscriber('joy', Joy, callbacks.controller_callback)
 ```
